@@ -1,0 +1,12 @@
+{
+  "name": "discord-bot-24-7",
+  "version": "1.0.0",
+  "description": "Bot Discord sempre online na VPS",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  }
+}
